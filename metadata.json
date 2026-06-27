@@ -1,0 +1,6 @@
+{
+  "name": "Maison de Beauté Siiou",
+  "description": "Système de gestion opérationnelle de luxe pour le personnel et les cabines de la Maison de Beauté Siiou en RDC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

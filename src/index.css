@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "EB Garamond", serif;
+  
+  --color-luxury-gold: #f0e0c8;
+  --color-luxury-gold-dark: #685d4a;
+  --color-luxury-accent: #b86f7a;
+  --color-luxury-charcoal: #1a1c1a;
+  --color-luxury-darken: #1c1b1b;
+  --color-luxury-ivory: #faf9f6;
+}
+
+/* Custom CSS to replicate screen design systems */
+.luxury-shadow {
+  box-shadow: 0px 4px 20px rgba(240, 224, 200, 0.45);
+}
+
+.luxury-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(240, 224, 200, 0.55);
+  box-shadow: 0px 4px 20px rgba(247, 231, 206, 0.25);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-card:hover {
+  border-color: #b86f7a; /* Rose gold interactive hover style */
+  transform: translateY(-2px);
+}
+
+.champagne-glow {
+  box-shadow: 0 0 40px -10px rgba(240, 224, 200, 0.25);
+}
+
+.glass-panel {
+  background: rgba(28, 27, 27, 0.75);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(240, 224, 200, 0.15);
+}
+
+/* Base resets & atmospheric effects */
+body {
+  background-color: #faf9f6;
+  color: #1a1c1a;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes float {
+  0% { transform: translateY(0) translateX(0); opacity: 0; }
+  10% { opacity: 0.18; }
+  90% { opacity: 0.18; }
+  100% { transform: translateY(-100vh) translateX(24px); opacity: 0; }
+}
+
+.animate-float {
+  animation: float 14s linear infinite;
+}
+
